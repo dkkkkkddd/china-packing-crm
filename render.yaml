@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: china-packing-crm
+    env: docker
+    plan: free
+    autoDeploy: true
+    healthCheckPath: /
